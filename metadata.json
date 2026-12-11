@@ -1,0 +1,6 @@
+{
+  "name": "Site Maker",
+  "description": "Kod yozmasdan bloklarni joylashtirib, zamonaviy saytlarni vizual yaratish va HTML/CSS/JS ko‘rinishida eksport qilish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
